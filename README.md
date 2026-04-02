@@ -31,7 +31,7 @@
 
 | 🤝 Volunteer Assignment | 🌊 System Logo |
 | :--- | :--- |
-| ![Volunteer Assignment](./public/Assign%20vol.png) | ![ResourceFlow Logo](./public/favicon.png) |
+| ![Volunteer Assignment](./public/Assign%20vol.png) | ![ResourceFlow Logo](./public/logo.png) |
 
 --- 
 
